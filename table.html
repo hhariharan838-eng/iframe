@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tables</title>
+    <style>
+        table{
+            width: 80%;
+            border-collapse: collapse;
+            margin-top: 10%;
+
+
+            
+        }
+        th,td{
+            border: 1px solid black;
+            text-align: center;
+            padding: 10px;
+        }
+        th{
+            background-color: bisque;
+
+        }
+        td:hover{
+            background-color: aquamarine;
+            color: black;
+            cursor: pointer;
+        }
+        .video{
+            border: 2px solid #333;
+            border-radius: 8px;
+            padding: 5px;
+            width: 455px;
+            height: 50vh;
+            margin-top: 20px;
+        }
+        .video iframe{
+            width: 450px;
+            height: 50vh;
+        }
+        audio {
+            margin-top: 20px;
+            width: 300px;
+            border: 2px solid #333;
+            border-radius: 8px;
+            background: #fff;
+            padding: 5px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="tab">
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Marks</th>
+            </tr>
+            <tr>
+                <td>001</td>
+                <td>Harii</td>
+                <td>22</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>zoro</td>
+                <td>23</td>
+                <td>100</td>
+            </tr>
+            <tr>
+                <td>003</td>
+                <td>Luffy</td>
+                <td>24</td>
+                <td>100</td>
+            </tr>
+        </table>
+    </div>
+    <h2 style="padding: 20px;">Iframes-video</h2>
+    <div class="video">
+        <iframe src="https://youtu.be/Ma1x7ikpid8?si=2nEF_E6kJ_RMkc3v" title="youtube video player"></iframe>
+    </div>
+
+    <div class="audio">
+        <h2 style="padding: 15px;">Audio</h2>
+        <audio controls>
+            <source src="sample-audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    
+</body>
+</html>
